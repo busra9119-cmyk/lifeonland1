@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Life on Land</title>
+
+  <!-- Ruffle -->
+  <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    #game-wrapper {
+      transform: scale(1.6); /* ⭐ THIS is the key */
+      transform-origin: center;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="game-wrapper">
+    <embed src="lifeonland.swf" width="800" height="600">
+  </div>
+</body>
+</html>
